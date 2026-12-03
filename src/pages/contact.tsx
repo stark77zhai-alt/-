@@ -37,7 +37,7 @@ export default function Contact() {
           </div>
           <div>
             <p style={{ fontSize: "12px", fontWeight: 400, letterSpacing: "0.14em", textTransform: "uppercase", color: "#77756F", marginBottom: "8px" }}>Base</p>
-            <p style={{ fontSize: "17px", fontWeight: 300, color: "#5A5954", letterSpacing: "0.01em" }}>Shanghai / Shenzhen</p>
+            <p style={{ fontSize: "17px", fontWeight: 300, color: "#5A5954", letterSpacing: "0.01em" }}>Shanghai</p>
           </div>
         </div>
       </main>

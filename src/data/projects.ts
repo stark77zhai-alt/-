@@ -1,5 +1,8 @@
+export type ProjectCategory = "narrative" | "commercial";
+
 export interface Project {
   id: string;
+  category: ProjectCategory;
   title: string;
   year: string;
   format: string;
@@ -15,6 +18,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "kavi",
+    category: "narrative",
     title: "KAVI",
     year: "2026",
     format: "",
@@ -34,6 +38,7 @@ export const projects: Project[] = [
   },
   {
     id: "letter-take-wind-away",
+    category: "narrative",
     title: "LETTER TAKE WIND AWAY",
     year: "2026",
     format: "16mm",
@@ -56,6 +61,7 @@ export const projects: Project[] = [
   },
   {
     id: "under-grace",
+    category: "narrative",
     title: "UNDER GRACE",
     year: "2025",
     format: "",
@@ -76,6 +82,7 @@ export const projects: Project[] = [
   },
   {
     id: "unspoken",
+    category: "narrative",
     title: "UNSPOKEN",
     year: "2025",
     format: "",
@@ -95,6 +102,7 @@ export const projects: Project[] = [
   },
   {
     id: "echo",
+    category: "narrative",
     title: "ECHO",
     year: "2024",
     format: "",
@@ -113,6 +121,7 @@ export const projects: Project[] = [
   },
   {
     id: "small-world",
+    category: "narrative",
     title: "SMALL WORLD",
     year: "2024",
     format: "16mm",

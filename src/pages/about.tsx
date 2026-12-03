@@ -64,21 +64,6 @@ export default function About() {
             >
               Read announcement ↗
             </a>
-            <a
-              className="detail-award-image-link"
-              href={`${base}under-grace-award.jpg`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Open the 2026 ASC Graduate Award image in a new tab"
-              style={{ marginTop: "24px" }}
-            >
-              <img
-                src={`${base}under-grace-award.jpg`}
-                alt="2026 ASC Student Heritage Award for Under Grace"
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
           </div>
           <div style={{ borderTop: "1px solid rgba(39,38,35,0.1)", paddingTop: "24px" }}>
             <p style={{ fontSize: "13px", fontWeight: 300, letterSpacing: "0.1em", textTransform: "uppercase", color: "#77756F", lineHeight: 2 }}>
@@ -101,18 +86,30 @@ export default function About() {
                </div>
                <div>
                   <p style={{ fontSize: "11px", fontWeight: 400, letterSpacing: "0.14em", textTransform: "uppercase", color: "#77756F", margin: "0 0 5px" }}>Base</p>
-                  <p style={{ fontSize: "15px", fontWeight: 300, color: "#5A5954", letterSpacing: "0.01em", margin: 0 }}>Shanghai / Shenzhen</p>
+                  <p style={{ fontSize: "15px", fontWeight: 300, color: "#5A5954", letterSpacing: "0.01em", margin: 0 }}>Shanghai</p>
                </div>
              </div>
            </div>
           </div>
         </div>
-        <div>
+        <div className="about-image-column">
           <img
             src={`${base}about-photo.jpg`}
             alt="Zhai Zhenglong filming on location"
             style={{ width: "100%", display: "block", borderRadius: "4px" }}
           />
+          <a
+            className="about-award-image-link"
+            href={`${base}under-grace-award.jpg`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the 2026 ASC Graduate Award image in a new tab"
+          >
+            <img
+              src={`${base}under-grace-award.jpg`}
+              alt="2026 ASC Student Heritage Award for Under Grace"
+            />
+          </a>
         </div>
       </main>
       <Footer />
